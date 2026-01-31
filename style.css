@@ -1,3 +1,7 @@
+body{
+    margin: 0 10%;
+}
+
 nav ul{
     display: flex;;
     gap: 10px;
@@ -12,4 +16,37 @@ li a{
 }
 nav li:hover{
     background-color: rgb(236, 208, 84);
+}
+
+#hero-section{
+    display: flex;
+    background-color: white;
+    min-height: 400px;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    box-shadow: rgb(76, 109, 98) 10px 10px 10px;
+    padding: 20px;
+}
+#textdiv{
+    width: 50%;
+}
+#imgdiv{
+    width: 50%;
+    height: auto;
+}
+#imgdiv img{
+    max-width: 100%;
+}
+#hero-section button{
+    background-color: aquamarine;
+    font-size: 1em;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: rgb(76, 109, 98) 2px 2px 30px;
+    cursor: pointer;
+}
+#hero-section button:hover{
+    background-color: yellow;
 }
